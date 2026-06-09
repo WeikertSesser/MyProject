@@ -1,0 +1,16 @@
+{
+  "name": "simple-test-project",
+  "version": "0.1.0",
+  "description": "A minimal test project scaffold.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "test",
+    "minimal"
+  ],
+  "author": "",
+  "license": "MIT"
+}
